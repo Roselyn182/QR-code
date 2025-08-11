@@ -1,0 +1,65 @@
+body{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: hsl(212, 45%, 89%);
+}
+.container{
+      position: absolute;  
+      width: 214px;
+      height: 333px;
+      background-color: white;
+      top: 100px;
+      border-radius: 10px;
+}
+.one{
+     position: relative;
+      width: 190px;
+      height: 180px;
+      margin-left: 10px;
+      margin-top: 12px;
+      border-radius: 10px;
+}
+.ink{
+     position: relative;
+      font-size: 16px;
+      text-align: center;
+      margin-top: 15px;
+}
+.rum{
+     position: relative;
+     color: hsl(216, 15%, 48%);
+      text-align: center;
+       font-size: 12px;
+}
+
+
+@media screen and (max-width: 640px) {
+     body {
+          min-height: 100vh;
+     }
+
+     .container {
+          position: static;
+          width: 80%;
+          height: auto;
+          padding: 1rem;
+     }
+
+     .one {
+          width: 100%;
+          height: auto;
+          margin: 0;
+     }
+
+     .ink {
+          font-size: 24px;
+          color: hsl(218, 44%, 22%);
+         
+     }
+     .rum{
+          font-size:17px
+     }
+
+    
+}
